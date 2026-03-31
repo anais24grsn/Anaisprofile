@@ -1,0 +1,157 @@
+/* Reset & Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --orange: #FF8C42;
+    --red: #FF3C38;
+    --pink: #FF006E;
+    --yellow: #FFD166;
+    --dark: #1D1D1D;
+    --bg: #F8F9FA;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: 'Roboto', sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.main-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Header */
+.hero-section {
+    background: white;
+    padding: 60px 40px;
+    text-align: center;
+    border: 5px solid var(--dark);
+    box-shadow: 15px 15px 0px var(--yellow);
+    margin-bottom: 50px;
+}
+
+/* --- THE PHOTO FIX --- */
+.profile-frame {
+    width: 180px;  /* Fixed size */
+    height: 180px; /* Fixed size */
+    margin: 0 auto 25px;
+    border: 5px solid var(--dark);
+    box-shadow: 8px 8px 0px var(--pink);
+    overflow: hidden; /* This crops the excess */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important; /* Forces the image to fit the box without stretching */
+    display: block;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+h1 span {
+    color: var(--red);
+    background: linear-gradient(to right, var(--orange), var(--pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-weight: 300;
+}
+
+/* NOUVEAU: Container pour les boutons sociaux */
+.social-links {
+    display: flex;
+    flex-wrap: wrap; /* Permet de passer à la ligne sur mobile */
+    justify-content: center;
+    gap: 15px; /* Espace entre les boutons */
+}
+
+/* Boutons */
+.cta-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--dark);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border: 2px solid var(--dark);
+    transition: 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--pink);
+    transform: translate(-4px, -4px);
+    box-shadow: 4px 4px 0px var(--yellow);
+}
+
+/* Passions Grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border: 4px solid var(--dark);
+    transition: 0.3s;
+}
+
+.card h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    margin: 15px 0;
+    text-transform: uppercase;
+}
+
+.icon {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+/* Card Borders */
+.border-orange { border-top: 12px solid var(--orange); }
+.border-red { border-top: 12px solid var(--red); }
+.border-pink { border-top: 12px solid var(--pink); }
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 10px 10px 0px var(--dark);
+}
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #AAA;
+}
